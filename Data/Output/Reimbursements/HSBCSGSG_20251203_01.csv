@@ -1,0 +1,6 @@
+Merchant_ID,Merchant_Name,Reimburse_ID,Reimburse_Date,Transaction_Date,Amount_Reimbursed,Bank_Account,Bank_Code,Branch_Code,SWIFT_Code,Remarks
+M011,Capital Convenience Store,RB_M011_20251202,20251203,2025-12-02,$3473.00,2362370499,7375,146,HSBCSGSG,CDC Voucher Redemption
+M027,Metro Hardware Store,RB_M027_20251202,20251203,2025-12-02,$3198.00,571-247-952,7375,146,HSBCSGSG,CDC Voucher Redemption
+M049,Pacific Garden Center,RB_M049_20251202,20251203,2025-12-02,$3236.00,413-395-817,7375,146,HSBCSGSG,CDC Voucher Redemption
+M030,Elite Restaurant,RB_M030_20251202,20251203,2025-12-02,$3051.00,227-581-121,7375,146,HSBCSGSG,CDC Voucher Redemption
+M035,Liberty Electronics,RB_M035_20251202,20251203,2025-12-02,$3355.00,3989238434,7375,146,HSBCSGSG,CDC Voucher Redemption

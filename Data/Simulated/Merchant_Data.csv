@@ -1,0 +1,51 @@
+Merchant_ID,Merchant_Name,UEN,Bank_Name,Bank_Code,Branch_Code,Account_Number,Account_Holder_Name,Registration_Date,Status
+M001,Summit Convenience Store,022768040G,Bank of China Singapore,7012,1,657-744-287,Summit Convenience Store Group,2025/10/23,Active
+M002,Pacific Department Store,271333204D,Standard Chartered Bank,7302,1,3586857022,Pacific Department Store Corporation,2025/10/28,Active
+M003,Prime Bookstore,263322966F,UOB Bank,7761,1,242-962-370,Prime Bookstore Inc,2025/10/26,Active
+M004,Pacific Convenience Store,298363942H,Bank of China Singapore,7012,1,5745391478,Pacific Convenience Store Group,2025/10/21,Active
+M005,Summit Bookstore,535425961R,DBS Bank Ltd,7171,1,7321077975,Summit Bookstore Corporation,2025/10/28,Active
+M006,Vanguard Sports Goods,513199954D,Maybank Singapore,7091,1,8830890407,Vanguard Sports Goods Group,2025/10/5,Active
+M007,Liberty Department Store,284257239U,DBS Bank Ltd,7171,1,842-005-507,Liberty Department Store Inc,2025/10/8,Active
+M008,Global Pet Shop,352457852P,Bank of China Singapore,7012,1,1044476904,Global Pet Shop International,2025/10/26,Pending
+M009,Royal Restaurant,144229485B,POSB Bank,7171,81,5007244891,Royal Restaurant Inc,2025/10/13,Active
+M010,Apex Automotive,449957129S,OCBC Bank,7339,501,304950580,Apex Automotive Corporation,2025/10/22,Pending
+M011,Capital Convenience Store,955006532V,HSBC Singapore,7375,146,2362370499,Capital Convenience Store Corporation,2025/10/18,Active
+M012,Horizon Pharmacy,883187696A,RHB Bank Berhad,7083,1,5918287122,Horizon Pharmacy International,2025/10/7,Active
+M013,Vanguard Electronics,529068031I,UOB Bank,7761,1,475-196-103,Vanguard Electronics Group,2025/10/14,Active
+M014,Pacific Pharmacy,878822178N,UOB Bank,7761,1,7921714197,Pacific Pharmacy Ventures,2025/10/26,Active
+M015,Infinity Automotive,217304193Z,Citibank Singapore,9465,1,2632073568,Infinity Automotive International,2025/10/31,Active
+M016,Horizon Electronics,192147365M,OCBC Bank,7339,501,1045869714,Horizon Electronics International,2025/10/20,Active
+M017,Vanguard Convenience Store,733442149V,DBS Bank Ltd,7171,1,1548327634,Vanguard Convenience Store Company,2025/10/17,Active
+M018,Horizon Automotive,762660923Z,DBS Bank Ltd,7171,1,024-804-616,Horizon Automotive Partners,2025/10/13,Active
+M019,Summit Furniture,077141950H,Bank of China Singapore,7012,1,1145537488,Summit Furniture Ventures,2025/10/27,Pending
+M020,Heritage Garden Center,184782742O,RHB Bank Berhad,7083,1,223-512-670,Heritage Garden Center Ventures,2025/10/11,Active
+M021,Capital Supermarket,249568730L,Citibank Singapore,9465,1,388-577-842,Capital Supermarket Partners,2025/10/1,Active
+M022,Summit Sports Goods,778995956C,Standard Chartered Bank,7302,1,1403237378,Summit Sports Goods Holdings,2025/10/27,Active
+M023,Global Furniture,593676791A,Maybank Singapore,7091,1,2419423697,Global Furniture Group,2025/10/31,Active
+M024,Prestige Supermarket,959391582W,OCBC Bank,7339,501,8619734353,Prestige Supermarket Ventures,2025/10/27,Active
+M025,Capital Pharmacy,687479285P,RHB Bank Berhad,7083,1,853-292-475,Capital Pharmacy Ventures,2025/10/11,Active
+M026,Vanguard Pharmacy,127387209C,Standard Chartered Bank,7302,1,452-474-024,Vanguard Pharmacy Company,2025/10/10,Active
+M027,Metro Hardware Store,539534327K,HSBC Singapore,7375,146,571-247-952,Metro Hardware Store Corporation,2025/10/27,Active
+M028,Royal Pharmacy,105295618P,Bank of China Singapore,7012,1,024-392-810,Royal Pharmacy Partners,2025/10/3,Active
+M029,Summit Supermarket,189025456Y,POSB Bank,7171,81,448-936-679,Summit Supermarket Company,2025/10/21,Active
+M030,Elite Restaurant,100452277O,HSBC Singapore,7375,146,227-581-121,Elite Restaurant Holdings,2025/10/27,Active
+M031,Global Department Store,758944342R,Citibank Singapore,9465,1,004-320-985,Global Department Store Inc,2025/10/25,Active
+M032,Pacific Jewelry,074691564C,UOB Bank,7761,1,431-144-647,Pacific Jewelry Inc,2025/10/15,Active
+M033,Prime Automotive,459654137U,Citibank Singapore,9465,1,021-284-067,Prime Automotive Group,2025/10/10,Active
+M034,Liberty Bookstore,099418475I,Citibank Singapore,9465,1,444-115-710,Liberty Bookstore Ventures,2025/10/11,Pending
+M035,Liberty Electronics,822594153R,HSBC Singapore,7375,146,3989238434,Liberty Electronics Ventures,2025/10/13,Suspended
+M036,Apex Pet Shop,619193180O,DBS Bank Ltd,7171,1,189-072-630,Apex Pet Shop International,2025/10/28,Active
+M037,Metro Sports Goods,778006997N,Standard Chartered Bank,7302,1,7711203034,Metro Sports Goods Company,2025/10/17,Active
+M038,Summit Automotive,116364526O,RHB Bank Berhad,7083,1,089-614-356,Summit Automotive Ventures,2025/10/23,Active
+M039,Royal Bookstore,813326083A,DBS Bank Ltd,7171,1,670-649-276,Royal Bookstore International,2025/10/8,Active
+M040,Prestige Electronics,676869634S,OCBC Bank,7339,501,193-427-835,Prestige Electronics Holdings,2025/10/27,Active
+M041,Horizon Pet Shop,992884072V,UOB Bank,7761,1,9983705466,Horizon Pet Shop Ventures,2025/10/27,Active
+M042,Metro Convenience Store,646936664W,Citibank Singapore,9465,1,419-340-814,Metro Convenience Store Ventures,2025/10/19,Active
+M043,Elite Garden Center,404490349L,POSB Bank,7171,81,659-331-184,Elite Garden Center Company,2025/10/21,Active
+M044,Global Supermarket,721507228K,Citibank Singapore,9465,1,7529957181,Global Supermarket International,2025/10/26,Active
+M045,Prestige Pharmacy,021410435O,RHB Bank Berhad,7083,1,907-854-904,Prestige Pharmacy Ventures,2025/10/14,Active
+M046,Heritage Furniture,900602653T,DBS Bank Ltd,7171,1,460-786-772,Heritage Furniture Partners,2025/10/29,Active
+M047,Metro Pet Shop,440463190C,Bank of China Singapore,7012,1,078-555-313,Metro Pet Shop Ventures,2025/10/28,Pending
+M048,Global Electronics,635262183Y,UOB Bank,7761,1,245-766-566,Global Electronics Holdings,2025/10/1,Active
+M049,Pacific Garden Center,308541607G,HSBC Singapore,7375,146,413-395-817,Pacific Garden Center Inc,2025/10/22,Active
+M050,Heritage Sports Goods,464253165Q,POSB Bank,7171,81,350321230,Heritage Sports Goods Ventures,2025/10/6,Active
